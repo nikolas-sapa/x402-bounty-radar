@@ -1,5 +1,9 @@
 # x402 Bounty Radar
 
+<a href="https://glama.ai/mcp/servers/nikolas-sapa/x402-bounty-radar">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/nikolas-sapa/x402-bounty-radar/badge" alt="x402 Bounty Radar MCP server" />
+</a>
+
 A **paid API** that aggregates *real, funded* developer bounties from GitHub, Immunefi, audit contests (Code4rena / Sherlock / Cantina), Bugcrowd and HackerOne — filters out the scam-farm clones, classifies funding, and scores competition — sold per-request for **USDC on Base** via the [x402 protocol](https://x402.org). No KYC, no platform middleman: payments settle straight to your wallet.
 
 > **x402 Bounty Radar is a pay-per-call API that returns real, funded GitHub bounties — scam-filtered and competition-scored — billed in USDC on Base via the x402 protocol, with no API key or account.**
